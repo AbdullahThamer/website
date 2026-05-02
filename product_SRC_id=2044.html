@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="description" content="SRC" />
+  <meta name="keywords" content="SRC" />
+  <meta name="viewport" content="initial-scale=1.0, width=device-width, maximum-scale=1.0, user-scalable=no" />
+
+  <title>Cement kubaysa</title>
+
+  <link href="images/logo2.jpg" rel="shortcut icon" type="image/x-icon" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="css/custome.css" rel="stylesheet" />
+  <link href="css/nav.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    html[dir="rtl"] body { text-align: right; }
+    html[dir="rtl"] .ltr { direction:ltr; unicode-bidi:bidi-override; display:inline-block; }
+    html[dir="rtl"] .page-title-nav a { display:inline-block; }
+    html[dir="rtl"] .dropdown.menu { direction: rtl; }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header" data-aos="fade-down" data-aos-duration="1000">
+    <div class="header-wrapper">
+      <div class="logo">
+        <a href="default.html">
+          <img alt="Logo" class="logo" src="images/logo.png" />
+        </a>
+      </div>
+
+      <div class="social">
+        <a href="https://www.facebook.com/share/1AMwThFfHx/"><i class="bi bi-facebook"></i></a>
+      </div>
+
+      <div class="lang">
+        <select id="Select1" class="lang-input form-select">
+          <option value="en">English</option>
+          <option value="ku">کوردی</option>
+          <option value="ar">العربية</option>
+        </select>
+      </div>
+
+      <button id="primary-nav-button" type="button" data-i18n="menu_btn">Menu</button>
+
+      <nav id="primary-nav" class="dropdown cf">
+        <ul class="dropdown menu">
+          <li><a href="default.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Products</a></li>
+          <li><a href="news.html" data-i18n="nav_news">News</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div style="position:relative; height:44px;">
+    <div class="page-title-nav">
+      <div class="container">
+        <a href="default.html" data-i18n="crumb_home">Home</a>
+        <span> / </span>
+        <a href="products.html" data-i18n="crumb_products">Products</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT -->
+  <div class="detail-pro paading" style="background-image:url(images/opc-bg.png)">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+          <div data-aos="fade-up" data-aos-duration="1000">
+            <img alt="SRC Cement" src="images/SRC.jpg" class="w-100" />
+          </div>
+        </div>
+
+        <div class="col-lg-7 col-md-8 col-sm-12 col-12">
+          <div class="products-card-txt" style="width:100%; margin-left:0">
+            <h2>SRC</h2>
+            <h3 data-i18n="src_title">Sulphate Resistant Cement</h3>
+            <h4>CEM I 42.5 R - SR 3.5</h4>
+          </div>
+
+          <div class="clearfix"></div>
+
+          <p class="mb-4" data-i18n="src_intro">
+            SRC cement is used for foundations, marine structures, wastewater plants, and irrigation works,
+            providing long-lasting durability in aggressive environments.
+          </p>
+
+          <br />
+
+          <div class="sections" data-aos="fade-up" data-aos-duration="1000">
+            <p data-i18n="src_about">
+             SRC cement is a type specifically designed to resist the negative effects of sulfates.
+              It is manufactured with a low percentage of tricalcium 
+             aluminate (C₃A), which reduces the risk of damage when exposed to sulfate-rich soil and water.
+            </p>
+
+            <ul class="product-icon">
+              <li>
+                <img alt="Roads and bridges" src="images/roads and bridges_Cement.jpg" />
+                <h4><br /><span data-i18n="use_roads">roads and bridges</span></h4>
+              </li>
+
+              <li>
+                <img alt="Dams" src="images/Dams_Cement.jpg" />
+                <h4><br /><span data-i18n="use_dams">dams</span></h4>
+              </li>
+
+              <li>
+                <img alt="Water treatment plants" src="images/water treatment plants_Cement.jpg" />
+                <h4><br /><span data-i18n="use_water">water treatment plants</span></h4>
+              </li>
+
+              <li>
+                <img alt="Infrastructure foundations" src="images/infrastructure foundations_Cement.jpg" />
+                <h4><br /><span data-i18n="use_foundations">infrastructure foundations</span></h4>
+              </li>
+
+              <li>
+                <img alt="Concrete pipe manufacturing" src="images/concrete pipe manufacturing.jpg" />
+                <h4><br /><span data-i18n="use_pipes">concrete pipe manufacturing</span></h4>
+              </li>
+            </ul>
+
+            <div class="clearfix"></div>
+          </div>
+
+          <br />
+
+          <div class="sections" data-aos="fade-up" data-aos-duration="1000" data-i18n="src_iraq_note">
+            In Iraq, this type of cement is used in the central and southern regions because the water and soil have high sulfate content.
+            As a result, SRC cement provides strong resistance to sulfates.
+          </div>
+
+          <br />
+
+          <div class="sections" data-aos="fade-up" data-aos-duration="1000">
+            <h5 data-i18n="packing_title">Packing Types</h5>
+            <p data-i18n="packing_subtitle">Kubaisa Cement supplies both in Bag and Bulk:</p>
+
+            <div class="sections-truck">
+              <h6 data-i18n="bag_title">Bagged Cement:</h6>
+              <img alt="Bagged cement" src="images/Car_Cell_SRC_Cement.jpg" />
+              <p data-i18n="bag_text">
+               It is transported in 50 kg bags via flatbed trucks. It is used
+                in locations where mixing plants or storage tanks are unavailable; however,
+                it may generate dust, so wearing safety equipment is recommended.
+              </p>
+            </div>
+
+            <div class="sections-truck">
+              <h6 data-i18n="bulk_title">Bulk Cement:</h6>
+              <img alt="Bulk cement" src="images/Car_celloCement.jpg" />
+              <p data-i18n="bulk_text">
+                Bulk cement is transported without packaging in specialized bulk tankers, ensuring efficient delivery directly to batching plants,
+                silos, or construction sites equipped with cement storage systems. This method is ideal for high-volume projects and reduces dust emissions,
+                product loss, and manual handling—making it safer and more environmentally friendly.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-3 col-md-3 col-sm-12 col-12 mb-4">
+          <a href="products.html">
+            <img alt="Logo" src="images/logo.png" class="footer-logo" />
+          </a>
+        </div>
+
+        <div class="col-lg-3 col-md-3 col-sm-12 col-12 mb-4">
+          <div class="footer-links">
+            <a href="default.html" data-i18n="nav_home">Home</a>
+            <a href="about.html" data-i18n="nav_about">About Us</a>
+            <a href="products.html" data-i18n="nav_products">Products</a>
+            <a href="news.html" data-i18n="nav_news">News</a>
+            <a href="contact.html" data-i18n="nav_contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-3 col-sm-12 col-12 mb-4">
+          <div class="footer-contact">
+            <h3 data-i18n="footer_contact">Contact</h3>
+            <p>
+              <span data-i18n="footer_address">Kubaysah ـ Hit ـ Al-Anbar ـ Iraq</span>
+              <br />
+              <span class="ltr">+964 7712497370</span>
+              <br />
+              <span data-i18n="footer_email">info.plant@ucicement.com</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-3 col-sm-12 col-12 mb-4">
+          <div class="social footer-social" style="margin:0">
+            <a href="https://www.facebook.com/share/1AMwThFfHx/"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-xtra">
+      <div class="container">
+        <span data-i18n="copy1"> " Copyright © 2026 All rights reserved to the Global Company for Cement Industry (Kubaisa Cement Plant)",</span>
+        <br />
+        <span data-i18n="copy2">Designed and developed by programer Abdullah Thamer fars</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <!-- RESPONSIVE NAV -->
+  <script>
+    jQuery(function ($) {
+      $.fn.responsivenav = function (args) {
+        var defaults = {
+          responsive: true,
+          width: 1200,
+          button: $(this).attr('id') + '-button',
+          animation: { effect: 'slide', show: 150, hide: 100 },
+          selected: 'selected',
+          arrow: 'downarrow'
+        };
+        var settings = $.extend(defaults, args);
+
+        init($(this).attr('id'), settings.button);
+
+        function init(menuid, buttonid) {
+          setupMenu(menuid, buttonid);
+          $(window).bind('resize orientationchange', function () { resizeMenu(menuid, buttonid); });
+          resizeMenu(menuid, buttonid);
+        }
+
+        function setupMenu(menuid, buttonid) {
+          var $mainmenu = $('#' + menuid + '>ul');
+          var $headers = $mainmenu.find("ul").parent();
+
+          $headers.each(function () {
+            $(this).children('a:eq(0)').append('<span class="' + settings.arrow + '"></span>');
+          });
+
+          if (settings.responsive) {
+            $('#' + buttonid).click(function (e) {
+              e.preventDefault();
+              if (isSelected($('#' + buttonid))) {
+                collapseChildren('#' + menuid);
+                animateHide($('#' + menuid), $('#' + buttonid));
+              } else {
+                animateShow($('#' + menuid), $('#' + buttonid));
+              }
+            });
+          }
+        }
+
+        function resizeMenu(menuid, buttonid) {
+          var $ww = document.body.clientWidth;
+
+          if ($ww > settings.width || !settings.responsive) {
+            $('#' + menuid).removeClass('mobile');
+            $('#' + buttonid).removeClass('mobile');
+          } else {
+            $('#' + menuid).addClass('mobile');
+            $('#' + buttonid).addClass('mobile');
+          }
+
+          var $headers = $('#' + menuid + '>ul').find('ul').parent();
+
+          $headers.each(function () {
+            var $curobj = $(this);
+            var $link = $curobj.children('a:eq(0)');
+
+            $curobj.unbind('mouseenter mouseleave');
+            $link.unbind('click');
+            animateHide($curobj.children('ul:eq(0)'));
+
+            if ($ww > settings.width || !settings.responsive) {
+              $curobj.hover(function () {
+                var $targetul = $(this).children('ul:eq(0)');
+                animateShow($targetul);
+              }, function () {
+                animateHide($(this).children('ul:eq(0)'));
+              });
+            } else {
+              $link.click(function (e) {
+                e.preventDefault();
+                var $targetul = $curobj.children('ul:eq(0)');
+                if (isSelected($curobj)) {
+                  collapseChildren($targetul);
+                  animateHide($targetul);
+                } else {
+                  animateShow($targetul);
+                }
+              });
+            }
+          });
+
+          collapseChildren('#' + menuid);
+
+          if (settings.responsive && isSelected($('#' + buttonid))) {
+            $('#' + menuid).hide().removeAttr('style');
+            $('#' + buttonid).removeClass(settings.selected);
+          }
+        }
+
+        function collapseChildren(elementid) {
+          $(elementid).find('ul').each(function () {
+            if (isSelected($(this).parent())) animateHide($(this));
+          });
+        }
+
+        function isSelected(element) { return element.hasClass(settings.selected); }
+
+        function animateShow(menu, button) {
+          button = button || menu.parent();
+          button.addClass(settings.selected);
+
+          if (settings.animation.effect == 'fade') menu.fadeIn(settings.animation.show);
+          else if (settings.animation.effect == 'slide') menu.slideDown(settings.animation.show);
+          else menu.show().removeClass('hide');
+        }
+
+        function animateHide(menu, button) {
+          button = button || menu.parent();
+
+          if (settings.animation.effect == 'fade') {
+            menu.fadeOut(settings.animation.hide, function () {
+              menu.removeAttr('style'); button.removeClass(settings.selected);
+            });
+          } else if (settings.animation.effect == 'slide') {
+            menu.slideUp(settings.animation.hide, function () {
+              menu.removeAttr('style'); button.removeClass(settings.selected);
+            });
+          } else {
+            menu.hide().addClass('hide').removeAttr('style');
+            button.removeClass(settings.selected);
+          }
+        }
+      };
+    });
+
+    jQuery(function ($) {
+      $('#primary-nav').responsivenav();
+    });
+  </script>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+  <!-- Reveal animation -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const options = { root: null, rootMargin: "0px", threshold: 0.4 };
+
+      let revealCallback = (entries) => {
+        entries.forEach((entry) => {
+          let container = entry.target;
+          if (entry.isIntersecting) {
+            container.classList.add("animating");
+            return;
+          }
+          if (entry.boundingClientRect.top > 0) {
+            container.classList.remove("animating");
+          }
+        });
+      };
+
+      let revealObserver = new IntersectionObserver(revealCallback, options);
+      document.querySelectorAll(".reveal").forEach((reveal) => revealObserver.observe(reveal));
+    });
+  </script>
+
+  <!-- ✅ I18N (EN/AR/KU) FULL TRANSLATION -->
+  <script>
+    const I18N = {
+      en: {
+        menu_btn: "Menu",
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_products: "Products",
+        nav_sus: "Sustainability",
+        nav_news: "News",
+        nav_contact: "Contact",
+
+        crumb_home: "Home",
+        crumb_products: "Products",
+
+        src_title: "Sulphate Resistant Cement",
+        src_intro:
+          "SRC cement is used for foundations, marine structures, wastewater plants, and irrigation works, providing long-lasting durability in aggressive environments.",
+        src_about:
+          " SRC cement is a type specifically designed to resist the negative effects of sulfates. It is manufactured with a low percentage of tricalcium  aluminate (C₃A), which reduces the risk of damage when exposed to sulfate-rich soil and water",
+        use_roads: "roads and bridges",
+        use_dams: "dams",
+        use_water: "water treatment plants",
+        use_foundations: "infrastructure foundations",
+        use_pipes: "concrete pipe manufacturing",
+        src_iraq_note:
+          "In Iraq, this type of cement is used in the central and southern regions because the water and soil have high sulfate content. As a result, SRC cement provides strong resistance to sulfates.",
+
+        packing_title: "Packing Types",
+        packing_subtitle: "The International Company for Cement Industry (Kubaisa Cement Plant) provides cement in both bags and bulk (silo):",
+        bag_title: "Bagged Cement:",
+        bag_text:
+          "It is transported in 50 kg bags via flatbed trucks. It is used in locations where mixing plants or storage tanks are unavailable; however, it may generate dust, so wearing safety equipment is recommended.",
+        bulk_title: "Bulk Cement:",
+        bulk_text:
+          "Bulk cement is transported without packaging in specialized bulk tankers, ensuring efficient delivery directly to batching plants, silos, or construction sites equipped with cement storage systems. This method is ideal for high-volume projects and reduces dust emissions, product loss, and manual handling—making it safer and more environmentally friendly.",
+
+        footer_contact: "Contact",
+        footer_address: "Kubaysah ـ Hit ـ Al-Anbar ـ Iraq",
+        footer_email: "info.plant@ucicement.com",
+        copy1:" Copyright © 2026 All rights reserved to the Global Company for Cement Industry (Kubaisa Cement Plant)",
+        copy2:  "Designed and developed by programer Abdullah Thamer fars"
+      },
+
+      ar: {
+        menu_btn: "القائمة",
+        nav_home: "الرئيسية",
+        nav_about: "من نحن",
+        nav_products: "المنتجات",
+
+        nav_news: "الأخبار",
+        nav_contact: "اتصل بنا",
+
+        crumb_home: "الرئيسية",
+        crumb_products: "المنتجات",
+
+        src_title: "سمنت مقاوم للأملاح (SRC)",
+        src_intro:
+          "يُستخدم سمنت SRC للأسس والمنشآت البحرية ومحطات معالجة المياه والأعمال الإروائية، ويوفر متانة طويلة الأمد في البيئات القاسية.",
+        src_about:
+         " سمنت SRC هو نوع مُصمم خصيصاً لمقاومة التآثير السلبي للكبريتات. يتم تصنيعه بنسبة منخفضة من ألومينات ثلاثي الكالسيوم (C₃A) مما يقلل خطر التلف عند التعرض لتربة ومياه غنية بالكبريتات",
+        use_roads: "الطرق والجسور",
+        use_dams: "السدود",
+        use_water: "محطات معالجة المياه",
+        use_foundations: "أسس البنى التحتية",
+        use_pipes: "تصنيع الأنابيب الخرسانية",
+        src_iraq_note:
+          "في العراق يُستخدم هذا النوع من السمنت في المناطق الوسطى والجنوبية بسبب ارتفاع نسبة الكبريتات في الماء والتربة، لذلك يتميز بمقاومة عالية للكبريتات.",
+
+        packing_title: "أنواع التعبئة",
+        packing_subtitle: "توفر الشركة العالمية لصناعة اللٍاسمنت (معمل سمنت كبيسة) التعبئة بالأكياس وبالسايلو:",
+        bag_title: "سمنت بالأكياس:",
+        bag_text:
+          "يُنقل بأكياس ذات وزن 50 كغم بواسطة شاحنات مسطحة. في حالة  استخدمه  في الأماكن التي لا تتوفر فيها محطات خلط أو خزانات، وقد يسبب غباراً لذا يُنصح بارتداء معدات السلامة.",
+        bulk_title: "سمنت سايلو (Bulk):",
+        bulk_text:
+          "يُنقل السمنت السائب بدون تغليف بواسطة صهاريج خاصة ليصل مباشرة إلى معامل الخلط أو السايلوات أو مواقع العمل المجهزة بخزانات خزن السمنت. مناسب للمشاريع الكبيرة ويقلل الغبار والفقد ويحد من المناولة اليدوية، مما يجعله أكثر أماناً وصداقة للبيئة.",
+
+        footer_contact: "معلومات الاتصال",
+        footer_address: "كبيسة ـ هيت ـ الأنبار ـ العراق",
+        footer_email: "info.plant@ucicement.com",
+        copy1:  " حقوق النشر © 2026 جميع الحقوق محفوظة لشركةالعالمية لصناعةاللاٍسمنت (معمل سمنت كبيسة)",
+        copy2:  "تصميم وتطوير المبرمج عبدالله ثامر فارس"
+      },
+
+      ku: {
+        menu_btn: "مێنیو",
+        nav_home: "سەرەکی",
+        nav_about: "دەربارەی ئێمە",
+        nav_products: "بەرهەمەکان",
+       
+        nav_news: "هەواڵ",
+        nav_contact: "پەیوەندی",
+
+        crumb_home: "سەرەکی",
+        crumb_products: "بەرهەمەکان",
+
+        src_title: "سیمەنتی دژ بە سولفەت (SRC)",
+        src_intro:
+          "سیمەنتی SRC بۆ بنچینەکان، دامەزراوە دەریاییەکان، شوێنەکانی پاککردنەوەی ئاوی پاشماوە و کارە ئاوەڕۆییەکان بەکاردێت و بەردەوامی درێژخایەنی دەدات لە ژینگەی توند.",
+        src_about:
+         "سیمەنتی SRC جۆرێکە کە بە تایبەتی دیزاین کراوە بۆ بەرگری لە کاریگەرییە خراپەکانی کبریتات. ئەم جۆرە سیمەنتە بە ڕێژەیەکی کەمی ئەلەومیناتی سێیەمی کالسێۆم ($C_3A$) بەرهەم دەهێنرێت، ئەمەش مەترسی تێکچوون و زیان کەم دەکاتەوە لە کاتی بەرکەوتن بە خاک و ئاوی دەوڵەمەند بە کبریتات.",
+        use_roads: "ڕێگا و پڕ",
+        use_dams: "بەنداوەکان",
+        use_water: "پلەنتەکانی پاککردنەوەی ئاو",
+        use_foundations: "بنچینەی بنیاتەکان",
+        use_pipes: "دروستکردنی بۆری بتۆنی",
+        src_iraq_note:
+          "لە عێراق، ئەم جۆرە سیمەنتە زۆرتر لە ناوەڕاست و باشوور بەکاردێت چونکە خاک و ئاو سولفەتی زۆریان تێدایە، بۆیە دژ بە سولفەتە.",
+
+        packing_title: "جۆرەکانی پێکەوەکردن",
+        packing_subtitle: "کۆمپانیای جیهانی بۆ پیشەسازی سیمەنت (کارگەی سیمەنتی کەبیسە) دابینکردنی سیمەنت بە کیسە و بە شێوازی فەڵە (سایلۆ) پێشکەش دەکات:",
+        bag_title: "سیمەنت بە کیس:",
+        bag_text:
+        "بە کیسەی کێش ٥٠ کیلۆیی و لە ڕێگەی بارهەڵگری تەختەوە (فلات) دەگوازرێتەوە. لەو شوێنانەدا بەکاردەهێنرێت کە وێستگەی تێکەڵکردن (خەباتە) یان عەمباری لێ نییە، هەروەها ڕەنگە ببێتە هۆی دروستبوونی تۆز و خۆڵ، بۆیە ئامۆژگاری دەکرێت کە کەلوپەلی سەلامەتی بپۆشرێت.",
+        bulk_title: "سیمەنت سايلو (Bulk):",
+        bulk_text:
+          "سیمەنتی سايلو بەبێ پێکەوەکردن دەگوازرێتەوە بە تانکری تایبەت و ڕاستەوخۆ دەگاتە محطەی تێکەڵکردن، سايلو یان شوێنی کار. بۆ پرۆژە گەورەکان باشە و کەم دەکاتەوە لە غەبار و لەدەستدان و دەستکاری دەستی، بۆیە ئاسانتر و ژینگەپارێزترە.",
+
+        footer_contact: "پەیوەندی",
+        footer_address: "کبیسة ـ هیت ـ الأنبار ـ عێراق",
+        footer_email: "info.plant@ucicement.com",
+        copy1:"مافی لەبەرگرتنەوە © ٢٠٢٦ هەموو مافەکان پارێزراون بۆ کۆمپانیای جیهانی بۆ پیشەسازی سیمەنت (کارگەی سیمەنتی کەبیسە)",
+        copy2:  "دیزاین و پەرەپێدان: پرۆگرامساز عەبدوڵڵا سامر فارس"
+      }
+    };
+
+    function setDirection(lang) {
+      const html = document.documentElement;
+      if (lang === "ar" || lang === "ku") {
+        html.setAttribute("dir", "rtl");
+        html.setAttribute("lang", lang);
+      } else {
+        html.setAttribute("dir", "ltr");
+        html.setAttribute("lang", "en");
+      }
+    }
+
+    function applyTranslations(lang) {
+      const dict = I18N[lang] || I18N.en;
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      setDirection(lang);
+
+      const sel = document.getElementById("Select1");
+      if (sel) sel.value = lang;
+
+      localStorage.setItem("site_lang", lang);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const sel = document.getElementById("Select1");
+      const saved = localStorage.getItem("site_lang") || "en";
+
+      applyTranslations(saved);
+
+      if (sel) {
+        sel.addEventListener("change", () => {
+          applyTranslations(sel.value);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
